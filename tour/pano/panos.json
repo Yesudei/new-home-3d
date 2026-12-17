@@ -1,0 +1,148 @@
+[
+ {
+  "id": "entrance",
+  "name": "Үүд",
+  "u": 7.1,
+  "v": 17.6,
+  "h": 1.55,
+  "links": [
+   "library",
+   "living"
+  ]
+ },
+ {
+  "id": "library",
+  "name": "Номын сан ба хуур",
+  "u": 7.5,
+  "v": 14.2,
+  "h": 1.55,
+  "links": [
+   "entrance",
+   "living",
+   "dining",
+   "hall"
+  ]
+ },
+ {
+  "id": "living",
+  "name": "Зочны өрөө",
+  "u": 8.4,
+  "v": 11.5,
+  "h": 1.55,
+  "links": [
+   "library",
+   "dining",
+   "hall",
+   "entrance"
+  ]
+ },
+ {
+  "id": "dining",
+  "name": "Хоолны хэсэг",
+  "u": 11.9,
+  "v": 12.0,
+  "h": 1.55,
+  "links": [
+   "living",
+   "library",
+   "kitchen",
+   "terrace"
+  ]
+ },
+ {
+  "id": "kitchen",
+  "name": "Гал тогоо",
+  "u": 11.3,
+  "v": 17.4,
+  "h": 1.55,
+  "links": [
+   "dining"
+  ]
+ },
+ {
+  "id": "terrace",
+  "name": "Тагт",
+  "u": 13.6,
+  "v": 15.3,
+  "h": 1.55,
+  "links": [
+   "dining"
+  ]
+ },
+ {
+  "id": "hall",
+  "name": "Коридор",
+  "u": 6.8,
+  "v": 7.4,
+  "h": 1.55,
+  "links": [
+   "living",
+   "hall2",
+   "bedroom3",
+   "bath6"
+  ]
+ },
+ {
+  "id": "hall2",
+  "name": "Коридор (унтлагын)",
+  "u": 6.8,
+  "v": 4.5,
+  "h": 1.55,
+  "links": [
+   "hall",
+   "master",
+   "bedroom2",
+   "bath9"
+  ]
+ },
+ {
+  "id": "master",
+  "name": "Мастер унтлагын өрөө",
+  "u": 2.5,
+  "v": 2.3,
+  "h": 1.55,
+  "links": [
+   "hall2"
+  ]
+ },
+ {
+  "id": "bedroom2",
+  "name": "Унтлагын өрөө 2",
+  "u": 10.7,
+  "v": 2.6,
+  "h": 1.55,
+  "links": [
+   "hall2"
+  ]
+ },
+ {
+  "id": "bedroom3",
+  "name": "Унтлагын өрөө 3",
+  "u": 11.0,
+  "v": 6.7,
+  "h": 1.55,
+  "links": [
+   "hall"
+  ]
+ },
+ {
+  "id": "bath6",
+  "name": "Угаалгын өрөө",
+  "u": 8.3,
+  "v": 7.6,
+  "h": 1.55,
+  "links": [
+   "hall"
+  ]
+ },
+ {
+  "id": "bath9",
+  "name": "Мастер угаалгын өрөө",
+  "u": 6.8,
+  "v": 2.0,
+  "h": 1.55,
+  "links": [
+   "hall2"
+  ]
+ }
+]

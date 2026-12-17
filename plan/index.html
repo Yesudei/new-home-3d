@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex"><link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Шинэ байр · 3D план</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #ebe7e1; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  #app { position: fixed; inset: 0; }
+  .panel { position: fixed; top: 16px; left: 16px; background: rgba(255,255,255,.88); backdrop-filter: blur(8px);
+           border-radius: 14px; padding: 14px 16px; box-shadow: 0 6px 24px rgba(0,0,0,.08); color: #2a2723; z-index: 5; }
+  .panel h1 { font-size: 15px; margin: 0 0 2px; font-weight: 650; }
+  .panel p { margin: 0 0 10px; font-size: 12px; color: #6d675f; }
+  .row { display: flex; gap: 6px; margin-top: 6px; flex-wrap: wrap; }
+  button { border: 1px solid #d8d2c9; background: #fff; color: #2a2723; border-radius: 9px; padding: 7px 11px;
+           font-size: 13px; cursor: pointer; }
+  button.on { background: #2a2723; color: #fff; border-color: #2a2723; }
+  button:hover { border-color: #2a2723; }
+  .label { font-size: 12px; color: #2a2723; background: rgba(255,255,255,.82); padding: 3px 8px; border-radius: 999px;
+           white-space: nowrap; box-shadow: 0 2px 8px rgba(0,0,0,.08); pointer-events: none; }
+  .label b { color: #9a8f80; font-weight: 600; margin-right: 4px; }
+  #hint { position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%); background: rgba(42,39,35,.85); color: #fff;
+          font-size: 13px; padding: 8px 14px; border-radius: 10px; display: none; z-index: 5; }
+  #plan { position: fixed; right: 16px; bottom: 16px; width: 220px; border-radius: 10px; box-shadow: 0 6px 24px rgba(0,0,0,.12);
+          display: none; z-index: 5; }
+  .panel a { color: #7a4327; font-size: 13px; display: inline-block; margin-top: 10px; }
+  @media (pointer: coarse) { [data-view="walk"] { display: none; } .label { font-size: 10px; padding: 2px 6px; } }
+  @media (max-width: 640px) { .panel { right: 16px; } }
+</style>
+<script type="importmap">
+{ "imports": { "three": "../vendor/build/three.module.js", "three/addons/": "../vendor/jsm/" } }
+</script>
+</head>
+<body>
+<div id="app"></div>
+<div class="panel">
+  <h1>Шинэ байр · 3D план</h1>
+  <p>Чирж эргүүлнэ, гүйлгэж томруулна. Тавилга нь анхны хувилбар.</p>
+  <div class="row">
+    <button data-view="orbit" class="on">3D</button>
+    <button data-view="top">Дээрээс</button>
+    <button data-view="walk">Алхах</button>
+  </div>
+  <div class="row">
+    <button id="walls">Бүтэн хана</button>
+    <button id="labels" class="on">Нэрс</button>
+  </div>
+  <a href="../">← Буцах</a>
+</div>
+<div id="hint">Дарж эргэн тойрноо харна · WASD / сумаар алхана · Shift = хурдан · Esc = гарах</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>

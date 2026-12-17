@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><link rel="icon" href="data:,">
+<title>Шинэ байр · 3D план</title>
+<meta name="description" content="Байрны 3D план: өрөөнүүдээр 360° аялж, зургуудыг үзээрэй.">
+<meta property="og:title" content="Шинэ байр · 3D план">
+<meta property="og:description" content="Өрөөнүүдээр 360° аялж, зургуудыг үзээрэй.">
+<meta property="og:image" content="https://yesudei.github.io/new-home-3d/renders/10_aerial.jpg">
+<meta property="og:type" content="website">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100svh; background: #e5e5e5; color: #2b2019; font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+         display: grid; grid-template-columns: minmax(300px, 400px) 1fr; align-items: center; overflow-x: hidden; gap: 0 32px; }
+  .text { padding: 40px 0 40px clamp(20px, 5vw, 72px); position: relative; z-index: 1; }
+  h1 { font-size: clamp(34px, 5vw, 56px); line-height: 1.05; letter-spacing: -.02em; font-weight: 650; margin: 0 0 14px; }
+  p { font-size: 17px; line-height: 1.5; color: #5b5048; margin: 0 0 28px; }
+  nav { display: grid; gap: 10px; }
+  nav a { display: block; padding: 14px 18px; border-radius: 12px; text-decoration: none; color: #2b2019; background: #f6f5f3; }
+  nav a b { display: block; font-size: 17px; font-weight: 600; }
+  nav a span { font-size: 14px; color: #6a5e55; }
+  nav a:hover { background: #fff; }
+  nav a.main { background: #4a2a1b; color: #fff; }
+  nav a.main span { color: #e3d3c8; }
+  nav a.main:hover { background: #5b3523; }
+  a:focus-visible { outline: 3px solid #b4693f; outline-offset: 3px; }
+  .plan { display: block; overflow: hidden; position: relative; }
+  .plan::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 18%; background: linear-gradient(90deg, #e5e5e5, transparent); }
+  .plan img { display: block; width: 100%; height: 100svh; object-fit: cover; object-position: 62% 50%; }
+  @media (max-width: 820px) {
+    body { display: block; }
+    .plan img { height: auto; aspect-ratio: 5 / 4; }
+    .text { padding: 32px 20px 28px; }
+    .plan::before { inset: 0 0 auto 0; width: auto; height: 15%; background: linear-gradient(#e5e5e5, transparent); }
+  }
+</style>
+</head>
+<body>
+<div class="text">
+  <h1>Шинэ байр</h1>
+  <p>Гурван унтлагын өрөө, номын сантай зочны өрөө, байрыг тойрсон урт тагт.</p>
+  <nav>
+    <a class="main" href="tour/"><b>360° аялал</b><span>Өрөөнөөс өрөөнд орж, эргэн тойрноо харна</span></a>
+    <a href="renders/"><b>Зургууд</b><span>Өрөө бүрийн зураг</span></a>
+    <a href="plan/"><b>3D план</b><span>Эргүүлж, томруулж үзнэ. Тавилга нь анхны хувилбар</span></a>
+  </nav>
+</div>
+<a class="plan" href="tour/" aria-label="360° аялал эхлүүлэх"><img src="renders/10_aerial.jpg" alt="Байрыг дээрээс харсан 3D план"></a>
+</body>
+</html>
