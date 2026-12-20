@@ -30,7 +30,7 @@ const cache = new Map();
 
 function loadTex(id) {
   if (!cache.has(id)) {
-    cache.set(id, new Promise((res, rej) => loader.load(`pano/${id}.jpg?v=12`, t => {
+    cache.set(id, new Promise((res, rej) => loader.load(`pano/${id}.jpg?v=13`, t => {
       t.colorSpace = THREE.SRGBColorSpace;
       t.mapping = THREE.EquirectangularReflectionMapping;
       res(t);
